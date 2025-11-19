@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenderInsight - Edukasi Kesetaraan Gender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">GenderInsight</h1>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" data-page="home" class="nav-link active">Beranda</a></li>
+                    <li><a href="#" data-page="articles" class="nav-link">Artikel</a></li>
+                    <li><a href="#" data-page="figures" class="nav-link">Tokoh Inspiratif</a></li>
+                    <li><a href="#" data-page="quiz" class="nav-link">Kuis</a></li>
+                    <li><a href="#" data-page="bookmarks" class="nav-link">Bookmark</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="app">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h2>Selamat Datang di GenderInsight</h2>
+                <p>Platform edukasi interaktif untuk meningkatkan kesadaran tentang kesetaraan gender</p>
+            </div>
+            <div class="feature-cards">
+                <div class="card">
+                    <h3>Artikel Edukasi</h3>
+                    <p>Pelajari tentang kesetaraan gender melalui artikel-artikel informatif</p>
+                </div>
+                <div class="card">
+                    <h3>Tokoh Inspiratif</h3>
+                    <p>Kenali tokoh-tokoh yang berjuang untuk kesetaraan gender</p>
+                </div>
+                <div class="card">
+                    <h3>Kuis Interaktif</h3>
+                    <p>Uji pengetahuan Anda tentang kesetaraan gender</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Articles Page -->
+        <section id="articles" class="page">
+            <div class="page-header">
+                <h2>Artikel Edukasi</h2>
+                <div class="search-container">
+                    <input type="text" id="articleSearch" placeholder="Cari artikel..." class="search-input">
+                    <button id="articleSearchBtn" class="search-btn">Cari</button>
+                </div>
+            </div>
+            <div id="articlesList" class="content-list"></div>
+        </section>
+
+        <!-- Figures Page -->
+        <section id="figures" class="page">
+            <div class="page-header">
+                <h2>Tokoh Inspiratif</h2>
+                <div class="search-container">
+                    <input type="text" id="figureSearch" placeholder="Cari tokoh..." class="search-input">
+                    <button id="figureSearchBtn" class="search-btn">Cari</button>
+                </div>
+            </div>
+            <div id="figuresList" class="content-list"></div>
+        </section>
+
+        <!-- Quiz Page -->
+        <section id="quiz" class="page">
+            <div class="page-header">
+                <h2>Kuis Edukasi</h2>
+            </div>
+            <div id="quizContainer" class="quiz-container">
+                <div id="quizStart" class="quiz-start">
+                    <p>Uji pengetahuan Anda tentang kesetaraan gender!</p>
+                    <button id="startQuizBtn" class="btn-primary">Mulai Kuis</button>
+                </div>
+                <div id="quizContent" class="quiz-content hidden"></div>
+                <div id="quizResult" class="quiz-result hidden"></div>
+            </div>
+        </section>
+
+        <!-- Bookmarks Page -->
+        <section id="bookmarks" class="page">
+            <div class="page-header">
+                <h2>Bookmark Saya</h2>
+            </div>
+            <div id="bookmarksList" class="content-list">
+                <p class="empty-message">Belum ada bookmark. Mulai bookmark artikel atau tokoh favorit Anda!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 GenderInsight. </p>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Data harus dimuat pertama -->
+    <script src="scripts/data.js"></script>
+    <script src="scripts/content.js"></script>
+    <script src="scripts/article.js"></script>
+    <script src="scripts/figure.js"></script>
+    <script src="scripts/quiz.js"></script>
+    <script src="scripts/bookmarkManager.js"></script>
+    <script src="scripts/repository.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
+

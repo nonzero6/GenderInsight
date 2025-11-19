@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "name": "R.A. Kartini",
+        "biography": "Raden Adjeng Kartini adalah pahlawan nasional Indonesia yang dikenal sebagai pelopor emansipasi perempuan Indonesia. Lahir pada 21 April 1879 di Jepara, Kartini memperjuangkan hak perempuan untuk mendapatkan pendidikan yang setara dengan laki-laki. Melalui surat-suratnya yang kemudian dibukukan dengan judul 'Habis Gelap Terbitlah Terang', Kartini menyuarakan pentingnya pendidikan bagi perempuan dan menentang tradisi yang membatasi hak-hak perempuan. Perjuangannya menginspirasi banyak perempuan Indonesia untuk memperjuangkan kesetaraan gender.",
+        "achievements": "Pelopor emansipasi perempuan Indonesia, pendiri sekolah untuk perempuan, penulis yang menginspirasi gerakan kesetaraan gender",
+        "country": "Indonesia",
+        "era": "1879-1904"
+    },
+    {
+        "id": 2,
+        "name": "Malala Yousafzai",
+        "biography": "Malala Yousafzai adalah aktivis pendidikan dan hak perempuan asal Pakistan yang menjadi penerima Nobel Perdamaian termuda pada usia 17 tahun. Lahir pada 12 Juli 1997, Malala mulai berbicara tentang hak pendidikan untuk anak perempuan sejak usia 11 tahun melalui blog anonim untuk BBC. Pada 2012, dia ditembak oleh Taliban karena aktivitasnya, tetapi selamat dan terus memperjuangkan hak pendidikan untuk semua anak. Melalui Malala Fund yang didirikannya, dia terus bekerja untuk memastikan bahwa semua anak perempuan memiliki akses ke pendidikan berkualitas selama 12 tahun.",
+        "achievements": "Penerima Nobel Perdamaian termuda, aktivis pendidikan global, pendiri Malala Fund",
+        "country": "Pakistan",
+        "era": "1997-sekarang"
+    },
+    {
+        "id": 3,
+        "name": "Ruth Bader Ginsburg",
+        "biography": "Ruth Bader Ginsburg adalah hakim agung Amerika Serikat yang dikenal sebagai pejuang kesetaraan gender dan hak-hak sipil. Lahir pada 15 Maret 1933, Ginsburg menghadapi diskriminasi gender sepanjang karir hukumnya, tetapi terus berjuang untuk kesetaraan. Sebagai hakim agung, dia menulis banyak opini penting yang memperluas hak-hak perempuan dan minoritas. Ginsburg dikenal karena pendekatannya yang sistematis dalam menantang undang-undang yang diskriminatif berdasarkan gender, membuka jalan bagi kemajuan kesetaraan gender di Amerika Serikat.",
+        "achievements": "Hakim Agung AS, pejuang kesetaraan gender, ikon hak-hak sipil",
+        "country": "Amerika Serikat",
+        "era": "1933-2020"
+    },
+    {
+        "id": 4,
+        "name": "Emmeline Pankhurst",
+        "biography": "Emmeline Pankhurst adalah pemimpin gerakan suffragette di Inggris yang memperjuangkan hak pilih untuk perempuan. Lahir pada 15 Juli 1858, Pankhurst mendirikan Women's Social and Political Union (WSPU) pada 1903, yang menggunakan taktik langsung dan kadang-kadang radikal untuk memperjuangkan hak pilih perempuan. Perjuangannya dan pengikutnya menghadapi penangkapan, penjara, dan bahkan pemogokan makan, tetapi akhirnya berhasil ketika Undang-Undang Representasi Rakyat 1918 memberikan hak pilih kepada sebagian besar perempuan di Inggris. Pankhurst diakui sebagai salah satu tokoh paling penting dalam sejarah perjuangan hak-hak perempuan.",
+        "achievements": "Pemimpin gerakan suffragette, pendiri WSPU, memperjuangkan hak pilih perempuan",
+        "country": "Inggris",
+        "era": "1858-1928"
+    },
+    {
+        "id": 5,
+        "name": "Chimamanda Ngozi Adichie",
+        "biography": "Chimamanda Ngozi Adichie adalah penulis dan aktivis feminis Nigeria yang dikenal karena karya-karyanya yang membahas isu gender, ras, dan identitas. Lahir pada 15 September 1977, Adichie menjadi terkenal melalui novel-novelnya seperti 'Half of a Yellow Sun' dan 'Americanah', serta esai feminisnya 'We Should All Be Feminists' yang diadaptasi dari TED Talk-nya yang viral. Adichie menggunakan platformnya untuk membahas pentingnya feminisme dan kesetaraan gender, khususnya dalam konteks Afrika dan diaspora Afrika. Karyanya menginspirasi banyak orang di seluruh dunia untuk memikirkan kembali konsep gender dan kesetaraan.",
+        "achievements": "Penulis pemenang penghargaan, aktivis feminis, pembicara TED yang berpengaruh",
+        "country": "Nigeria",
+        "era": "1977-sekarang"
+    }
+]
+
