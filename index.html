@@ -11,11 +11,16 @@
         <nav class="navbar">
             <div class="nav-container">
                 <h1 class="logo">GenderInsight</h1>
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+                        🌙
+                    </button>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#" data-page="home" class="nav-link active">Beranda</a></li>
                     <li><a href="#" data-page="articles" class="nav-link">Artikel</a></li>
@@ -54,9 +59,17 @@
         <section id="articles" class="page">
             <div class="page-header">
                 <h2>Artikel Edukasi</h2>
-                <div class="search-container">
-                    <input type="text" id="articleSearch" placeholder="Cari artikel..." class="search-input">
-                    <button id="articleSearchBtn" class="search-btn">Cari</button>
+                <div class="actions-group">
+                    <div class="search-container">
+                        <input type="text" id="articleSearch" placeholder="Cari artikel..." class="search-input">
+                        <button id="articleSearchBtn" class="search-btn">Cari</button>
+                    </div>
+                    <div class="filter-container">
+                        <label for="categoryFilter">Kategori</label>
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="all">Semua</option>
+                        </select>
+                    </div>
                 </div>
             </div>
             <div id="articlesList" class="content-list"></div>
@@ -81,7 +94,7 @@
             </div>
             <div id="quizContainer" class="quiz-container">
                 <div id="quizStart" class="quiz-start">
-                    <p>Uji pengetahuan Anda tentang kesetaraan gender!</p>
+                    <p>Uji pengetahuan Kamu tentang kesetaraan gender!</p>
                     <button id="startQuizBtn" class="btn-primary">Mulai Kuis</button>
                 </div>
                 <div id="quizContent" class="quiz-content hidden"></div>

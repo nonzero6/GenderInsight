@@ -9,6 +9,8 @@ Aplikasi edukasi interaktif yang bertujuan meningkatkan kesadaran masyarakat ten
 3. **Kuis Edukasi** - Kuis interaktif untuk menguji pengetahuan tentang kesetaraan gender
 4. **Pencarian** - Fitur pencarian untuk artikel dan tokoh
 5. **Bookmark/Favorit** - Menyimpan artikel atau tokoh favorit menggunakan localStorage
+6. **Filter Kategori** - Pilih kategori artikel untuk fokus belajar sesuai minat
+7. **Dark Mode** - Toggle tema terang/gelap dengan preferensi tersimpan
 
 ## Struktur Proyek
 
@@ -172,11 +174,11 @@ Lihat file `UML_DIAGRAMS.md` untuk diagram lengkap:
 - **localStorage** - Persistensi data bookmark
 
 **Tidak menggunakan:**
-- ❌ Node.js / npm
-- ❌ Bundler (Webpack, Vite, dll)
-- ❌ Babel / Transpiler
-- ❌ Library pihak ketiga
-- ❌ Framework (React, Vue, dll)
+- Node.js / npm
+- Bundler (Webpack, Vite, dll)
+- Babel / Transpiler
+- Library pihak ketiga
+- Framework (React, Vue, dll)
 
 ## Catatan Penting
 
@@ -186,6 +188,7 @@ Lihat file `UML_DIAGRAMS.md` untuk diagram lengkap:
 4. **localStorage**: Bookmark disimpan di browser localStorage
 5. **No Server Required**: Data di-embed langsung di `data.js`, tidak perlu server untuk fetch JSON
 6. **Pure Vanilla JS**: Tidak ada dependencies, bisa dibuka langsung di browser
+7. **Dark Mode Persisten**: Preferensi tema disimpan di `localStorage` agar konsisten saat reload
 
 ## Fitur yang Bisa Dikembangkan
 

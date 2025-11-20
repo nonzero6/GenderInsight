@@ -142,13 +142,13 @@ class Quiz {
         let emoji = '';
 
         if (percentage >= 80) {
-            message = 'Luar biasa! Pengetahuan Anda tentang kesetaraan gender sangat baik!';
+            message = 'Luar biasa! Pengetahuan Kamu tentang kesetaraan gender sangat baik!';
             emoji = '🎉';
         } else if (percentage >= 60) {
-            message = 'Bagus! Anda memiliki pemahaman yang baik tentang kesetaraan gender.';
+            message = 'Bagus! Kamu memiliki pemahaman yang baik tentang kesetaraan gender.';
             emoji = '👍';
         } else {
-            message = 'Terus belajar! Baca lebih banyak artikel untuk meningkatkan pemahaman Anda.';
+            message = 'Terus belajar! Baca lebih banyak artikel untuk meningkatkan pemahaman Kamu.';
             emoji = '📚';
         }
 

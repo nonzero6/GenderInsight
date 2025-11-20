@@ -11,6 +11,8 @@ class GenderInsightApp {
     #quiz;
     #currentPage;
     #currentDetail;
+    #currentCategory;
+    #themeStorageKey;
 
     constructor() {
         this.#articleRepository = new ArticleRepository();
@@ -19,6 +21,8 @@ class GenderInsightApp {
         this.#quiz = null;
         this.#currentPage = 'home';
         this.#currentDetail = null;
+        this.#currentCategory = 'all';
+        this.#themeStorageKey = 'genderinsight_theme';
     }
 
     /**
@@ -29,12 +33,20 @@ class GenderInsightApp {
         this.#articleRepository.loadData();
         this.#figureRepository.loadData();
 
+        // Setup data-driven UI
+        this.#populateCategoryFilter();
+
+        // Apply saved preferences
+        this.#applySavedTheme();
+
         // Setup event listeners
         this.#setupNavigation();
         this.#setupSearch();
+        this.#setupCategoryFilter();
         this.#setupBookmark();
         this.#setupQuiz();
         this.#setupMobileMenu();
+        this.#setupThemeToggle();
 
         // Render halaman awal
         this.#renderPage('home');
@@ -77,6 +89,40 @@ class GenderInsightApp {
     }
 
     /**
+     * Apply theme preference jika ada
+     */
+    #applySavedTheme() {
+        const savedTheme = localStorage.getItem(this.#themeStorageKey);
+        const isDark = savedTheme === 'dark';
+        document.body.classList.toggle('dark', isDark);
+        this.#updateThemeToggleLabel(isDark);
+    }
+
+    /**
+     * Setup theme toggle
+     */
+    #setupThemeToggle() {
+        const themeToggle = document.getElementById('themeToggle');
+        if (!themeToggle) return;
+        themeToggle.addEventListener('click', () => {
+            const shouldEnableDark = !document.body.classList.contains('dark');
+            document.body.classList.toggle('dark', shouldEnableDark);
+            localStorage.setItem(this.#themeStorageKey, shouldEnableDark ? 'dark' : 'light');
+            this.#updateThemeToggleLabel(shouldEnableDark);
+        });
+    }
+
+    /**
+     * Update label/icon theme toggle
+     */
+    #updateThemeToggleLabel(isDark) {
+        const themeToggle = document.getElementById('themeToggle');
+        if (!themeToggle) return;
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.textContent = isDark ? '☀️' : '🌙';
+    }
+
+    /**
      * Setup search functionality
      */
     #setupSearch() {
@@ -110,6 +156,33 @@ class GenderInsightApp {
             if (e.key === 'Enter') {
                 performFigureSearch();
             }
+        });
+    }
+
+    /**
+     * Populate kategori filter
+     */
+    #populateCategoryFilter() {
+        const categoryFilter = document.getElementById('categoryFilter');
+        if (!categoryFilter) return;
+        const categories = this.#articleRepository.getCategories();
+        const options = [
+            '<option value="all">Semua</option>',
+            ...categories.map(category => `<option value="${category}">${category}</option>`)
+        ];
+        categoryFilter.innerHTML = options.join('');
+        categoryFilter.value = this.#currentCategory;
+    }
+
+    /**
+     * Setup kategori filter
+     */
+    #setupCategoryFilter() {
+        const categoryFilter = document.getElementById('categoryFilter');
+        if (!categoryFilter) return;
+        categoryFilter.addEventListener('change', () => {
+            this.#currentCategory = categoryFilter.value;
+            this.#renderArticles();
         });
     }
 
@@ -253,9 +326,21 @@ class GenderInsightApp {
         const articlesList = document.getElementById('articlesList');
         if (!articlesList) return;
 
+        const filterInput = document.getElementById('categoryFilter');
+        if (filterInput) {
+            filterInput.value = this.#currentCategory;
+        }
+
         let articles = keyword 
             ? this.#articleRepository.search(keyword)
             : this.#articleRepository.getAll();
+
+        if (this.#currentCategory && this.#currentCategory !== 'all') {
+            const selectedCategory = this.#currentCategory.toLowerCase();
+            articles = articles.filter(
+                article => article.getCategory().toLowerCase() === selectedCategory
+            );
+        }
 
         articlesList.innerHTML = '';
 

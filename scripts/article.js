@@ -1,3 +1,5 @@
+const ARTICLE_PLACEHOLDER_IMAGE = "https://placehold.co/600x400?text=GenderInsight";
+
 /**
  * Class Article - Mewarisi dari Content
  * Menerapkan prinsip OOP: Inheritance dan Polymorphism
@@ -7,12 +9,14 @@ class Article extends Content {
     #content;
     #category;
     #author;
+    #image;
 
-    constructor(id, title, content, category, author) {
+    constructor(id, title, content, category, author, image = ARTICLE_PLACEHOLDER_IMAGE) {
         super(id, title); // Inheritance: memanggil constructor parent class
         this.#content = content;
         this.#category = category;
         this.#author = author;
+        this.#image = image || ARTICLE_PLACEHOLDER_IMAGE;
     }
 
     // Getter methods (Encapsulation)
@@ -26,6 +30,10 @@ class Article extends Content {
 
     getAuthor() {
         return this.#author;
+    }
+
+    getImage() {
+        return this.#image;
     }
 
     // Setter methods (Encapsulation)
@@ -45,6 +53,10 @@ class Article extends Content {
         this.#author = author;
     }
 
+    setImage(image) {
+        this.#image = image || ARTICLE_PLACEHOLDER_IMAGE;
+    }
+
     /**
      * Polymorphism: Implementasi method render() yang berbeda dari parent class
      */
@@ -58,6 +70,9 @@ class Article extends Content {
             <button class="bookmark-btn" data-id="${this.getId()}" data-type="article" aria-label="Bookmark">
                 <span class="bookmark-icon">☆</span>
             </button>
+            <div class="article-image-wrapper">
+                <img src="${this.#image}" alt="Ilustrasi ${this.getTitle()}" class="article-image" onerror="this.onerror=null;this.src='${ARTICLE_PLACEHOLDER_IMAGE}';">
+            </div>
             <span class="category">${this.#category}</span>
             <h3>${this.getTitle()}</h3>
             <p class="description">${this.#content.substring(0, 150)}...</p>
@@ -79,6 +94,9 @@ class Article extends Content {
             <button class="bookmark-btn" data-id="${this.getId()}" data-type="article" aria-label="Bookmark">
                 <span class="bookmark-icon">☆</span>
             </button>
+            <div class="article-image-wrapper detail-image">
+                <img src="${this.#image}" alt="Ilustrasi ${this.getTitle()}" class="article-image" onerror="this.onerror=null;this.src='${ARTICLE_PLACEHOLDER_IMAGE}';">
+            </div>
             <span class="category">${this.#category}</span>
             <h2>${this.getTitle()}</h2>
             <p class="author">Oleh: ${this.#author}</p>
@@ -125,6 +143,7 @@ class Article extends Content {
             content: this.#content,
             category: this.#category,
             author: this.#author,
+            image: this.#image,
             createdAt: this.getCreatedAt()
         };
     }

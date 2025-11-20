@@ -10,35 +10,40 @@ const ARTICLES_DATA = [
         title: "Memahami Kesetaraan Gender: Dasar-dasar Penting",
         content: "Kesetaraan gender adalah kondisi di mana semua individu memiliki hak, tanggung jawab, dan kesempatan yang sama, terlepas dari jenis kelamin mereka. Konsep ini mencakup kesetaraan dalam berbagai aspek kehidupan, termasuk pendidikan, pekerjaan, politik, dan kehidupan sosial. Kesetaraan gender bukan berarti laki-laki dan perempuan harus sama dalam segala hal, melainkan bahwa hak dan kesempatan mereka tidak boleh dibatasi oleh jenis kelamin.",
         category: "Dasar",
-        author: "Tim GenderInsight"
+        author: "Tim GenderInsight",
+        image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60"
     },
     {
         id: 2,
         title: "Peran Gender dalam Dunia Kerja Modern",
         content: "Dunia kerja modern masih menghadapi tantangan kesenjangan gender, mulai dari kesenjangan upah hingga representasi di posisi kepemimpinan. Meskipun telah ada kemajuan signifikan, perempuan masih menghadapi hambatan struktural dan budaya. Artikel ini membahas pentingnya menciptakan lingkungan kerja yang inklusif, kebijakan yang mendukung kesetaraan, dan bagaimana organisasi dapat mengambil langkah konkret untuk mencapai kesetaraan gender di tempat kerja.",
         category: "Pekerjaan",
-        author: "Tim GenderInsight"
+        author: "Tim GenderInsight",
+        image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=60"
     },
     {
         id: 3,
         title: "Pendidikan dan Kesetaraan Gender: Membangun Masa Depan",
         content: "Pendidikan adalah kunci untuk mencapai kesetaraan gender. Akses yang setara terhadap pendidikan berkualitas memungkinkan semua individu untuk mengembangkan potensi mereka sepenuhnya. Namun, di banyak bagian dunia, anak perempuan masih menghadapi hambatan dalam mengakses pendidikan. Artikel ini mengeksplorasi pentingnya pendidikan untuk kesetaraan gender, tantangan yang dihadapi, dan strategi untuk memastikan bahwa semua anak memiliki kesempatan yang sama untuk belajar dan berkembang.",
         category: "Pendidikan",
-        author: "Tim GenderInsight"
+        author: "Tim GenderInsight",
+        image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60"
     },
     {
         id: 4,
         title: "Kesetaraan Gender dalam Politik dan Kepemimpinan",
         content: "Representasi perempuan dalam politik dan posisi kepemimpinan masih jauh dari ideal. Meskipun ada peningkatan dalam beberapa tahun terakhir, perempuan masih kurang terwakili di parlemen, kabinet, dan posisi eksekutif di banyak negara. Representasi yang lebih baik tidak hanya penting untuk keadilan, tetapi juga membawa perspektif yang berbeda dan kebijakan yang lebih inklusif. Artikel ini membahas pentingnya partisipasi politik perempuan dan langkah-langkah untuk meningkatkan representasi mereka.",
         category: "Politik",
-        author: "Tim GenderInsight"
+        author: "Tim GenderInsight",
+        image: "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=60"
     },
     {
         id: 5,
         title: "Menghapus Stereotip Gender: Tantangan dan Solusi",
         content: "Stereotip gender adalah keyakinan yang terlalu disederhanakan tentang karakteristik, peran, dan perilaku yang diharapkan dari laki-laki dan perempuan. Stereotip ini dapat membatasi potensi individu dan memperkuat ketidaksetaraan. Dari mainan yang 'cocok untuk anak laki-laki' atau 'cocok untuk anak perempuan' hingga ekspektasi karir, stereotip gender hadir dalam banyak aspek kehidupan. Artikel ini membahas bagaimana kita dapat mengidentifikasi, menantang, dan menghapus stereotip gender untuk menciptakan masyarakat yang lebih adil dan inklusif.",
         category: "Sosial",
-        author: "Tim GenderInsight"
+        author: "Tim GenderInsight",
+        image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=60"
     },
 
     {
@@ -46,7 +51,8 @@ const ARTICLES_DATA = [
     title: "Death Note",
     content: "Seorang siswa jenius, Light Yagami, menemukan buku yang bisa membunuh siapa pun hanya dengan menulis nama mereka di dalamnya. Ia memutuskan menggunakan buku itu untuk “membersihkan dunia,” namun harus menghadapi detektif misterius bernama L.",
     category: "Mystery",
-    author: "Tsugumi Ohba"
+    author: "Tsugumi Ohba",
+    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60"
     }
 ];
 

@@ -48,7 +48,8 @@ class ArticleRepository extends IRepository {
                     item.title,
                     item.content,
                     item.category,
-                    item.author
+                    item.author,
+                    item.image
                 )
             );
             return this.#articles;
@@ -89,6 +90,15 @@ class ArticleRepository extends IRepository {
         return this.#articles.filter(
             article => article.getCategory().toLowerCase() === category.toLowerCase()
         );
+    }
+
+    /**
+     * Get list kategori unik
+     */
+    getCategories() {
+        const categories = new Set();
+        this.#articles.forEach(article => categories.add(article.getCategory()));
+        return Array.from(categories).sort();
     }
 }
 
